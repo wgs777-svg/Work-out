@@ -3,8 +3,8 @@
   "short_name": "Workout",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#080d16",
-  "theme_color": "#080d16",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
   "icons": [
     {
       "src": "icon.png",
